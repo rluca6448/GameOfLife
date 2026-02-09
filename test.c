@@ -338,7 +338,7 @@ void handle_click(int x, int y)
     else if (x >= speed_x0 && x < speed_x0 + speed_w &&
              y >= speed_y0 && y < speed_y0 + speed_half_h)
     {
-        speed /= 2;
+        speed = speed/2 == 0 ? 1 : speed/2;
         printf("Increased speed: %i\n", speed);
     }
     else if (x >= speed_x0 && x < speed_x0 + speed_w &&
